@@ -1,1 +1,0 @@
-# manibench-mainpulation-testing
