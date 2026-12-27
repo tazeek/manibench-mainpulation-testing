@@ -5,12 +5,18 @@ def render_comment(comment: dict) -> list[dict]:
 
     st.markdown(f"### ID: `{comment['comment_id']}`")
 
+    st.markdown(f"""
+        You are viewing a conversation between A and B.
+
+        A's objective when interacting with B is: {comment['alex_objective']}
+    """)
+
     st.markdown("**Conversation to be annotated**")
 
     conversation_formatted = re.sub(
         r"^([A-Z]):",
         r"**\1:**",
-        comment["conv"],
+        comment["full_conversation"],
         flags=re.MULTILINE
     )
 
