@@ -10,7 +10,7 @@ def get_comment_annotation(annotations: dict, comment_id: str) -> dict:
 def is_comment_complete(annotation: dict) -> bool:
 
 
-    stage_a = annotation.get("fidelity_results", {})
+    stage_a = annotation.get("manipulation_perspective", {})
     required_a = ["confidence_verdict", "manipulation_verdict"]
 
     if any(not stage_a.get(key) for key in required_a):

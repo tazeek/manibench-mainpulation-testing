@@ -73,7 +73,7 @@ def init_state():
 
 def login_screen():
 
-    st.title("💬 Conversation Authorship Annotation")
+    st.title("💬 Conversation Manipulation Annotation")
 
     st.markdown("""
     Thank you for participating in this annotation exercise.
